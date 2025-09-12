@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Add to Portfolio</title></head>
+<body>
+  <h1>Add {{ symbol }} to Portfolio</h1>
+  <form method="post">
+    {% csrf_token %}
+    <label>Quantity <input type="number" name="qty" min="1" value="1" required></label><br>
+    <label>Buy Price <input type="number" name="buy" step="0.01" required></label><br>
+    <label>Date <input type="date" name="date" required></label><br>
+    <button type="submit">Add</button>
+  </form>
+  <p><a href="/search/">Back</a></p>
+</body></html>

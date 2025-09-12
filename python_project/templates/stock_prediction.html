@@ -1,0 +1,11 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Stock Prediction</title></head>
+<body>
+  <h1>Prediction for {{ symbol }} on {{ date }}</h1>
+  <p>Predicted Price: {{ predicted_price }}</p>
+  <p>Current Price: {{ current }}</p>
+  {% if plot_base64 %}
+    <img alt="Prediction Plot" src="data:image/png;base64,{{ plot_base64 }}" />
+  {% endif %}
+  <p><a href="/predict/">Predict another</a></p>
+</body></html>
